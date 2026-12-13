@@ -127,9 +127,8 @@ function landing() {
       <div class="price"><h3>Pro</h3><div class="amt">Planned</div><ul><li>Several businesses</li><li>Insights & recommendations</li><li>Priority support</li></ul></div>
     </div><p class="muted center">Prices will be tested with pilot businesses before they are finalised.</p></section>
   <section id="team" class="l-sec alt"><h2>The team</h2>
-    <div class="team">${[['Abdulmuheymin', 'Computer Engineering', 'Key Resources & Activities · Workflow A'], ['Anwar', 'Computer Engineering', 'Key Partnerships · Workflow B'],
-      ['Burak', 'Industrial Engineering', 'Customer Segments, Value Propositions & Relationships'], ['Semih', 'Industrial Engineering', 'Channels, Revenue Streams & Cost Structure']]
-      .map(([n, d, r]) => `<div class="member"><div class="m-av">${n[0]}</div><b>${n}</b><small>${d}</small><p>${r}</p></div>`).join('')}</div></section>
+    <div class="team">${['Abdulmuheymin', 'Anwar', 'Burak', 'Semih']
+      .map((n) => `<div class="member"><div class="m-av">${n[0]}</div><b>${n}</b></div>`).join('')}</div></section>
   <footer class="l-foot"><span>${LOGO} LocalBoost AI</span><span>A student project prototype. Example data is used for demonstration.</span></footer>
 </div>`;
 }
