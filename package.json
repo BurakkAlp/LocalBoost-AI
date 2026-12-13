@@ -1,0 +1,8 @@
+{
+  "name": "localboost-ai",
+  "private": true,
+  "type": "module",
+  "description": "LocalBoost AI – AI-powered social media assistant for small businesses (Netlify site + Netlify Functions).",
+  "scripts": { "dev": "node dev-server.js", "test": "node test/smoke.js" },
+  "engines": { "node": ">=20" }
+}
